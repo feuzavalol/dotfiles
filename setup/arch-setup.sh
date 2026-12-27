@@ -11,7 +11,7 @@ sudo pacman -S --needed --noconfirm \
     vlc obsidian librewolf rofi papirus-icon-theme \
     obs-studio inkscape \
     texlive-meta \
-    uv zoxide ripgrep tree bat yay \
+    uv zoxide ripgrep tree bat yay fzf \
     zsh neovim tailscale yay ttf-jetbrains-mono \
     discord \
     cups 
@@ -22,10 +22,7 @@ sudo systemctl enable --now cups # Used to be able to print things - more work i
 # you need to add the printer manually
 sudo systemctl enable --now tailscaled
 
-# --- fzf (git install, as in the original script) ---
-if [ ! -d "$HOME/.fzf" ]; then
-    git clone --depth 1 https://github.com/junegunn/fzf.git "$HOME/.fzf"
-fi
-"$HOME/.fzf/install"
+# Install Rust
+curl --proto '=https' --tlsv1.2 -sSf https://sh.rustup.rs | sh
 
 echo "Done. Restart your shell."
