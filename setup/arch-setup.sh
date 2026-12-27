@@ -12,7 +12,7 @@ sudo pacman -S --needed --noconfirm \
     obs-studio inkscape \
     texlive-meta \
     uv zoxide ripgrep tree bat yay fzf \
-    zsh neovim tailscale yay ttf-jetbrains-mono \
+    zsh neovim tailscale yay ttf-jetbrains-mono dbeaver \
     discord \
     cups 
 
